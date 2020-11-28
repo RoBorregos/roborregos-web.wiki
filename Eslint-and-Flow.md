@@ -1,0 +1,1 @@
+* https://github.com/facebook/flow/issues/5874
