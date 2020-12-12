@@ -1,3 +1,27 @@
+## Unit Testing of components
+We make use of [Jest](https://jestjs.io/docs/en/getting-started.html), the [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) and [Enzyme](https://enzymejs.github.io/enzyme/) to test component functionality and simulate runtime events.
+
+Just `npm install` to install all test dependencies and run:
+`npm test` to run all tests.
+
+### Default tests
+All components must validate at least:
+* Renderization of (main) structural components
+* Correct order of elements with a Snapshot match testing
+
+### Functional tests
+Tests must be done to validate the functionality of the following:
+* Button clicks
+* Scrolls
+* Keypress
+* Dynamic components
+* Responsivity
+* Events that create any state changes in a component
+
+There are many examples of how all these tests can be implemented in the Members, About, and Projects modules.
+
+**Using Enzyme is recommended to test event management.**
+
 ## Useful Links
 - [Element existance](https://timonweb.com/javascript/how-to-test-if-element-existsdoesnt-exist-with-jest-and-react-testing-library/)
 - [Resizing](https://stackoverflow.com/questions/45868042/figuring-out-how-to-mock-the-window-size-changing-for-a-react-component-test)
