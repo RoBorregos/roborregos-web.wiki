@@ -1,6 +1,6 @@
 # Welcome to the roborregos-web wiki!
 
-Here you will find more information about the repo standards and testing.
+Here you will find more information about the repo standards, testing, and the project in general.
 
 ## Follow us
 For more, don't forget to follow us on our social media and website:
