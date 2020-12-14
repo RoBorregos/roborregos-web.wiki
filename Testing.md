@@ -17,6 +17,8 @@ Tests must be done to validate the functionality of the following:
 * Dynamic components
 * Responsivity
 * Events that create any state changes in a component
+* Timing a dynamic component
+* Structure of the component in the DOM 
 
 There are many examples of how all these tests can be implemented in the Members, About, and Projects modules.
 
@@ -30,3 +32,4 @@ There are many examples of how all these tests can be implemented in the Members
 - [Enzyme adapter](https://stackoverflow.com/questions/50222545/enzyme-expects-an-adapter-to-be-configured)
 - [Enzyme testing](https://www.reactnative.guide/7-testing/7.3-enzyme-testing.html)
 - [Keydown Simulation](https://stackoverflow.com/questions/33638385/simulate-keydown-on-document-for-jest-unit-testing)
+- [Jest Timers Use](https://jestjs.io/docs/en/timer-mocks)
