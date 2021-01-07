@@ -3,22 +3,56 @@
 The project will follow the Kanban board design, having these 5 main columns:
 * Icebox: issues not delegated yet. 
 * Backlog: issues already delegated. 
-* In progress: issues where workig is . 
+* In progress: issues we are currently working on. 
 * Under review: issues with a PR already created to solve them and ready to be reviewed/currently being reviewed. 
 * Done [can only be modified by the PM]: issues already accepted and merged. 
 
 ### Issues 
 Specific objectives to perform, such as update the content in a view, fix responsiveness bug, create a view, etc.
 
-To be able to move an issue from "In Progress" to "Under Review" you have to mark all checkboxes of the Merge Checklist i nthe issue.
+To be able to move an issue from "In Progress" to "Under Review" you have to mark all checkboxes of the Merge Checklist in the issue.
 
-### Pull Pequests
+### Pull Requests
 To create a Pull Request you should follow this process:
 1. Choose one of your issues
-2. Branch from develop with a specific name to the issue, **use camelcase**
+2. Branch from _develop_ with a specific name to the issue, **use camelcase**
 3. Make your modifications in the corresponding files, git pull and push
 4. Check that everything on the Merge Checklist is done
 5. Make the PR of your branch to **Develop**
+
+### Check your code
+
+Before uploading any code to the repository, be sure to run the following checks:
+
+1. **Pass the eslint checker.** This is done automatically if you've installed the vscode extension. However, to do a manual check, simply run:
+
+```bash
+$ yarn eslint src
+```
+
+2. **Pass the flow checker.** This could be done automatically if you've installed the vscode extension. However, it is good to do a manual check. For that, check that your files have the following comment on the first line:
+
+```
+// @flow
+```
+
+This comment tells flow to check the file. Finally, simply run:
+
+```bash
+$ yarn flow check src
+```
+
+Or instead of `src`, you can select the specific file. I.e. `src/App.js`
+
+Alternatively, one can also run the `eslint-check` and `flow-check` scripts.
+
+
+3. **Pass the tests** This ensures that nothing has been broken with your changes. To perform the check, run:
+
+```bash
+$ yarn test
+```
+
 
 ### Branch standard
 To create a branch use:
@@ -34,7 +68,7 @@ The branch name depends on the purpose of the branch:
   * Ex: `content/timeline`
 * **`design/`**: For designers, issues to develop views
   * Ex: `design/candidatesPage`
-* **`docs/`**: Docs or readme changes
+* **`docs/`**: Docs or readme changes`
 
 ## Project Roles 
 * PM
