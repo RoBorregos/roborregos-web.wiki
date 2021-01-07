@@ -2,7 +2,7 @@
 *Github Projects* will be used to organize issues.
 The project will follow the Kanban board design, having these 5 main columns:
 * Icebox: issues not delegated yet. 
-* Backlog: issues already delegated. 
+* To do: issues already delegated. 
 * In progress: issues we are currently working on. 
 * Under review: issues with a PR already created to solve them and ready to be reviewed/currently being reviewed. 
 * Done [can only be modified by the PM]: issues already accepted and merged. 
