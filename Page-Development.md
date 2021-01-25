@@ -1,5 +1,5 @@
 ## Developing components
-For the developing of views and components we are using [Material UI](https://material-ui.com/getting-started/supported-components/) as well as [React Bootstrap](https://react-bootstrap.github.io/components/alerts/).
+For the developing of views and components we are using [Material UI](https://material-ui.com/getting-started/supported-components/) as well as [React Bootstrap](https://react-bootstrap.github.io/components/alerts/) and other [npm react components](npmjs.com).
 
 It is recommended to first look if there is any component in these libraries that can be used to develop the view/component in the project.
 
