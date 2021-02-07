@@ -19,6 +19,7 @@ Tests must be done to validate the functionality of the following:
 * Events that create any state changes in a component
 * Timing a dynamic component
 * Structure of the component in the DOM 
+* Image requires (when sourcing it to img components)
 
 There are many examples of how all these tests can be implemented in the Members, About, and Projects modules.
 
