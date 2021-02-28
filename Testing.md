@@ -1,3 +1,14 @@
+## UI/UX Testing [WIP]
+
+### Responsivity
+Developers can use the inspector to view their design in different screen sizes (phone and ipad).
+For monitor sizes we can recommend:
+* 3840x2160
+* 1920x1080
+* 1366x768
+* 2560x1600
+* your own screen size
+
 ## Unit Testing of components
 We make use of [Jest](https://jestjs.io/docs/en/getting-started.html), the [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) and [Enzyme](https://enzymejs.github.io/enzyme/) to test component functionality and simulate runtime events.
 
