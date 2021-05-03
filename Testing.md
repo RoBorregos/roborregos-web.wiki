@@ -6,6 +6,7 @@ For monitor sizes we can recommend:
 * 3840x2160
 * 2560x1600
 * 1920x1080
+* 1617x789
 * 1600x900
 * 1536x864
 * 1440x900
