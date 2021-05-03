@@ -4,9 +4,13 @@
 Developers can use the inspector to view their design in different screen sizes (phone and ipad).
 For monitor sizes we can recommend:
 * 3840x2160
-* 1920x1080
-* 1366x768
 * 2560x1600
+* 1920x1080
+* 1600x900
+* 1536x864
+* 1440x900
+* 1366x768
+* 1280x720
 * your own screen size
 
 ## Unit Testing of components
