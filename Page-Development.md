@@ -20,8 +20,12 @@ Some CSS standard are:
 
 ## Design
 All designs are made in _invision_ and _Canva_. You can see them here:
+* [Home](https://www.canva.com/design/DAETk68FVr8/NigXOwc8e6T9cOqOwZc9qQ/view?website#2:we-create)
+* [About](https://www.canva.com/design/DAETkxjg1bw/48z0rKHjO4z39Y55GpAcBQ/view?website#2:title-page)
 * [Projects](https://www.canva.com/design/DAEMYIN36Uk/mf9wc_o0YdfpkHUKbB8XLg/view?website#2:title-page)
-TODO: links to designs
+* [Members](https://www.canva.com/design/DAETVONPRhc/Pk7AQKYBITUzxRxiovI1Ig/view?website#2)
+* [Candidates](https://www.canva.com/design/DAETksRJsB8/KR7Gz-_veYWyjE-DYTz82w/view?website#2:roles-click-to-apply)
+* [Support Us](https://www.canva.com/design/DAETkwpfxvE/JyB-od1UPqjVd2vj06DZUg/view?website#2:title-page)
 
 When documenting designs some points to take into account are:
 * If the design and animations implemented are posiible to mimic by code
