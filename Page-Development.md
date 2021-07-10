@@ -34,6 +34,9 @@ When documenting designs some points to take into account are:
 * Responsive views (normally just large and small view)
 
 ## Content
-All content must be written on a Google Docs document for revision and syntax errors. One must not change the code before having the content written.
+Our web page is how we present ourselves to others! It is necessary to keep the web page updated (members, timeline, protect info, contact).
+
+- For static content: All content must be written on a Google Docs document for revision and syntax errors. One must not change the code before having the content written.
+- Updatable content (members, timeline): simply add it to the CSV/[google spreadsheet](https://docs.google.com/spreadsheets/d/1Hw8PF6q8g7-jmp-Tbomvno0e00zRh0pgCZjTFXFlILk/edit?usp=sharing) and use the python scripts inside `src/scripts` to generate the JSONS
 
 We are currently using JSONS for the content, so it is easier to design their structure in code; nevertheless, it must be reviewed before the PR with the design team, as well as other people involucrated (team members, executive committee, etc).
